@@ -75,7 +75,54 @@ class EnemyDataTest(unittest.TestCase):
         rules = {name: next((sec["access_rules"] for sec in s["sections"] if sec["name"] == "Lesser demon"), None)
                  for name, s in squares.items()}
         self.assertEqual(rules["Long Library Enemies"], ["$canJump,$canCheckEnemies"])
-        self.assertEqual(rules["Necromancy Laboratory Enemies"], ["$canCheckEnemies"])
+        self.assertEqual(rules["Necromancy Laboratory Enemies"], ["$canAccessInvertedCastle,$canCheckEnemies"])
+
+
+class RegionRuleTest(unittest.TestCase):
+    """Enemies follow the randomizer's regions, including areas split into parts."""
+
+    def _rules(self, square, enemy):
+        squares = {s["name"]: s for s in gen.build_locations()[0]["children"]}
+        return next(sec["access_rules"] for sec in squares[square]["sections"] if sec["name"] == enemy)
+
+    def test_upper_olrox_needs_flight(self):
+        self.assertEqual(self._rules("Olrox's Quarters Enemies", "Bloody zombie"), ["$canFly,$canCheckEnemies"])
+
+    def test_lower_olrox_needs_a_jump_or_the_colosseum_backdoor(self):
+        self.assertEqual(self._rules("Olrox's Quarters Enemies", "Hammer"),
+                         ["$canJump,$canCheckEnemies", "open_are,jewelofopen,$canCheckEnemies"])
+
+    def test_no_repeated_requirements(self):
+        self.assertEqual(self._rules("Olrox's Quarters Enemies", "Olrox"), ["$canFly,$canTransform,$canCheckEnemies"])
+
+    def test_succubus_needs_flight(self):
+        for rule in self._rules("Underground Caverns Enemies", "Succubus"):
+            self.assertIn("$canFly", rule.split(","))
+
+    def test_starting_areas_need_nothing(self):
+        self.assertEqual(self._rules("Castle Entrance Enemies", "Bat"), ["$canCheckEnemies"])
+
+    def test_every_inverted_enemy_needs_the_inverted_castle(self):
+        for square in gen.build_locations()[0]["children"]:
+            if square["name"][:-len(" Enemies")] in gen.INVERTED_AREAS:
+                for sec in square["sections"]:
+                    for rule in sec["access_rules"]:
+                        self.assertIn("$canAccessInvertedCastle", rule.split(","), f"{square['name']}: {sec['name']}")
+
+    def test_every_rule_ends_with_the_faerie_scroll_check(self):
+        for square in gen.build_locations()[0]["children"]:
+            for sec in square["sections"]:
+                for rule in sec["access_rules"]:
+                    self.assertTrue(rule.endswith(gen.BASE_RULE), rule)
+
+    def test_every_zone_has_a_region(self):
+        for location_id, name, zones in gen.ENEMIES:
+            for zone in zones:
+                self.assertIn(gen.enemy_region(zone, name), gen.REGION_RULES, f"{name}: {zone}")
+
+    def test_split_area_overrides_name_real_enemies(self):
+        for zone, name in gen.ENEMY_REGIONS:
+            self.assertTrue(any(e[1] == name and zone in e[2] for e in gen.ENEMIES), f"{zone} {name}")
 
     def test_every_mapped_code_is_a_real_section(self):
         sections = set()

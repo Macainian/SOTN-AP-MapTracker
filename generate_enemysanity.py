@@ -206,6 +206,45 @@ INVERTED_AREAS = [
     "Death Wing's Lair", 'Anti-Chapel', 'Reverse Caverns', 'Cave', 'Floating Catacombs',
 ]
 
+# Where each enemy is reached, following the randomizer's regions. Some areas are split in parts with
+# different requirements; enemies not named here are in the area's main part.
+REGION_RULES = {
+    # Each region: alternatives (any one is enough); within one, comma-separated codes are all needed.
+    'Always': [''],
+    'Upper Clock Tower': ['$canJump'],
+    'Royal Chapel': ['jewelofopen', '$canJump'],
+    'Upper Castle Keep': ['$canFly'],
+    "Lower Olrox's Quarters": ['$canJump', 'open_are,jewelofopen'],
+    "Upper Olrox's Quarters": ['$canFly'],
+    'Colosseum': ['$canJump', 'open_are,jewelofopen'],
+    'Lower Underground Caverns': ['jewelofopen', 'open_no4'],
+    'Upper Underground Caverns': ['jewelofopen', 'open_no4,$canFly'],
+    'Succubus Underground Caverns': ['jewelofopen,$canFly', 'open_no4,$canFly'],
+    'Abandoned Mine': ['jewelofopen,$canFly', 'jewelofopen,leapstone', 'jewelofopen,$canDash', 'open_no4,$canFly'],
+    'Inverted Castle': ['$canAccessInvertedCastle'],
+}
+
+ZONE_REGIONS = {
+    'NO3': 'Always', 'NP3': 'Always', 'NZ0': 'Always', 'NO0': 'Always', 'NO1': 'Always', 'BO4': 'Always',
+    'LIB': 'Always',
+    'DAI': 'Royal Chapel', 'BO5': 'Royal Chapel',
+    'NO2': "Upper Olrox's Quarters", 'BO0': "Upper Olrox's Quarters",
+    'ARE': 'Colosseum', 'BO2': 'Colosseum',
+    'NO4': 'Upper Underground Caverns', 'BO3': 'Upper Underground Caverns', 'DRE': 'Upper Underground Caverns',
+    'CHI': 'Abandoned Mine', 'BO7': 'Abandoned Mine', 'CAT': 'Abandoned Mine', 'BO1': 'Abandoned Mine',
+    'NZ1': 'Upper Clock Tower',
+    'TOP': 'Upper Castle Keep',
+}
+
+# Enemies the randomizer puts in a different part of their area: (zone, enemy) -> region.
+ENEMY_REGIONS = {
+    ('NO2', 'Spectral sword'): "Lower Olrox's Quarters",
+    ('NO2', 'Blade'): "Lower Olrox's Quarters",
+    ('NO2', 'Hammer'): "Lower Olrox's Quarters",
+    ('NO4', 'Frozen shade'): 'Lower Underground Caverns',
+    ('NO4', 'Succubus'): 'Succubus Underground Caverns',
+}
+
 # Extra requirements the randomizer adds for some enemies, in the enemy's first zone only.
 SPECIAL_RULES = {
     462: '$canJump',             # Flea armor
@@ -263,6 +302,33 @@ def enemy_areas(zones):
     return areas
 
 
+def enemy_region(zone, enemy_name):
+    """The randomizer's region for an enemy in a zone."""
+    if (zone, enemy_name) in ENEMY_REGIONS:
+        return ENEMY_REGIONS[(zone, enemy_name)]
+    if zone.startswith('R'):
+        return 'Inverted Castle'
+    return ZONE_REGIONS[zone]
+
+
+def section_rules(location_id, enemy_name, zones, area):
+    """Access rules for an enemy in one area: its region's requirement plus any enemy-specific one."""
+    first_zone = next(zone for zone in zones if ZONE_AREAS[zone] == area)
+    extra = [BASE_RULE]
+    if location_id in SPECIAL_RULES and area == ZONE_AREAS[zones[0]]:
+        extra.insert(0, SPECIAL_RULES[location_id])
+    rules = []
+    for alternative in REGION_RULES[enemy_region(first_zone, enemy_name)]:
+        parts = []
+        for part in ','.join([alternative] + extra).split(','):
+            if part and part not in parts:
+                parts.append(part)
+        rule = ','.join(parts)
+        if rule not in rules:
+            rules.append(rule)
+    return rules
+
+
 def square_position(map_name, area):
     """Center of an area's square on a map."""
     for row_index, row in enumerate(MAPS[map_name]['rows']):
@@ -278,15 +344,11 @@ def build_locations():
     """The enemysanity locations, as written to locations/enemysanity.json."""
     sections = {area: [] for area in NORMAL_AREAS + INVERTED_AREAS}
     for location_id, name, zones in ENEMIES:
-        areas = enemy_areas(zones)
-        for area in areas:
-            rule = BASE_RULE
-            if location_id in SPECIAL_RULES and area == areas[0]:
-                rule = SPECIAL_RULES[location_id] + ',' + BASE_RULE
+        for area in enemy_areas(zones):
             sections[area].append({
                 'name': section_name(name),
                 'item_count': 1,
-                'access_rules': [rule],
+                'access_rules': section_rules(location_id, name, zones, area),
             })
 
     children = []
@@ -303,7 +365,6 @@ def build_locations():
             })
         children.append({
             'name': square_name(area),
-            'access_rules': ['@' + area],
             'sections': sections[area],
             'map_locations': map_locations,
         })
