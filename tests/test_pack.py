@@ -5,6 +5,10 @@ Run from the repo root:
     python -m unittest discover -s tests -v
 """
 import json
+import os
+import re
+import shutil
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -40,6 +44,80 @@ class PackTest(unittest.TestCase):
         versions = json.loads((REPO / "versions.json").read_text(encoding="utf-8-sig"))
         listed = [v.get("package_version") for v in versions.get("versions", [])]
         self.assertIn(manifest["package_version"], listed)
+
+
+def _find_lua():
+    """A Lua 5.4 interpreter: $LUA, then the usual names on PATH, then the Windows installer's folder."""
+    if os.environ.get("LUA"):
+        return os.environ["LUA"]
+    for name in ("lua5.4", "lua54", "lua"):
+        found = shutil.which(name)
+        if found:
+            return found
+    local = Path(os.environ.get("LOCALAPPDATA", "")) / "Programs" / "Lua" / "bin" / "lua.exe"
+    return str(local) if local.is_file() else None
+
+
+def _location_paths():
+    """Every "Area/.../Location/Section" path the location files define, plus the location paths."""
+    paths = set()
+
+    def walk(node, prefix):
+        path = f"{prefix}/{node['name']}" if prefix else node["name"]
+        paths.add(path)
+        for section in node.get("sections", []):
+            paths.add(f"{path}/{section['name']}")
+        for child in node.get("children", []):
+            walk(child, path)
+
+    for file in (REPO / "locations").rglob("*.json"):
+        for node in json.loads(file.read_text(encoding="utf-8-sig")):
+            walk(node, "")
+    return paths
+
+
+def _item_codes():
+    codes = set()
+    for file in (REPO / "items").glob("*.json"):
+        for item in json.loads(file.read_text(encoding="utf-8-sig")):
+            codes.update(c.strip() for c in item.get("codes", "").split(",") if c.strip())
+    return codes
+
+
+class LuaScriptTest(unittest.TestCase):
+    def test_lua_scripts(self):
+        lua = _find_lua()
+        if not lua:
+            self.skipTest("no Lua interpreter found (set LUA or install Lua 5.4)")
+        result = subprocess.run([lua, "tests/lua/test_scripts.lua"], cwd=REPO,
+                                capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+
+class AutotrackingMappingTest(unittest.TestCase):
+    def test_location_mapping_points_at_real_sections(self):
+        text = (REPO / "scripts" / "autotracking" / "location_mapping.lua").read_text(encoding="utf-8")
+        refs = re.findall(r'\[\d+\]\s*=\s*"@([^"]+)"', text)
+        self.assertTrue(refs, "no location mappings found")
+        paths = _location_paths()
+        missing = sorted({r for r in refs if r not in paths})
+        self.assertEqual(missing, [], "unknown locations in location_mapping.lua")
+
+    def test_location_rules_point_at_real_locations(self):
+        paths = _location_paths()
+        missing = set()
+        for file in (REPO / "locations").rglob("*.json"):
+            text = file.read_text(encoding="utf-8-sig")
+            for ref in re.findall(r'@([^",\]\[{}]+)', text):
+                if ref.strip() not in paths:
+                    missing.add(f"{file.relative_to(REPO).as_posix()}: @{ref.strip()}")
+        self.assertEqual(sorted(missing), [], "unknown @location references in rules")
+
+    def test_item_mapping_points_at_real_items(self):
+        text = (REPO / "scripts" / "autotracking" / "item_mapping.lua").read_text(encoding="utf-8")
+        codes = set(re.findall(r'\{\s*"([a-z0-9_]+)"\s*,\s*"(?:toggle|progressive|consumable)"', text))
+        self.assertTrue(codes, "no item mappings found")
+        self.assertEqual(sorted(codes - _item_codes()), [], "unknown item codes in item_mapping.lua")
 
 
 class CheckerTest(unittest.TestCase):
