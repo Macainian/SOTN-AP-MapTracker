@@ -1,0 +1,2199 @@
+[
+    {
+        "name": "Enemysanity",
+        "visibility_rules": [
+            "enemysanity"
+        ],
+        "children": [
+            {
+                "name": "Castle Entrance Enemies",
+                "sections": [
+                    {
+                        "name": "Bat",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Zombie",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Merman",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Warg",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bone scimitar",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Merman (red)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bloody zombie",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Gaibon",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Slogra",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Owl",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Owl knight",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Blade",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Gurkha",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canHighJump,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 48,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 48,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Alchemy Laboratory Enemies",
+                "sections": [
+                    {
+                        "name": "Blood skeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Skeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bone scimitar",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Spittle bone",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Axe knight",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bloody zombie",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Gaibon",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Slogra",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 144,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 144,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Marble Gallery Enemies",
+                "sections": [
+                    {
+                        "name": "Skeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Axe knight",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Slinger",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Ouija table",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Skelerang",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Ghost",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Marionette",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Diplocephalus",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Flea man",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Plate lord",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Stone rose",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Ctulhu",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 239,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 239,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Outer Wall Enemies",
+                "sections": [
+                    {
+                        "name": "Skeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Medusa head",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bone musket",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Medusa head (yellow)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Axe knight (armored)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bone archer",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Doppleganger10",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Skeleton ape",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Spear guard",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Sword lord",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Armor lord",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 335,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 335,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Long Library Enemies",
+                "sections": [
+                    {
+                        "name": "Thornweed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Flea man",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Spellbook",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Ectoplasm",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Dhuron",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Magic tome",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Corpseweed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Flea armor",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Lesser demon",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 431,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 431,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Royal Chapel Enemies",
+                "sections": [
+                    {
+                        "name": "Bat",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Skelerang",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bone pillar",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Winged guard",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Corner guard",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Black crow",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Blue raven",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bone halberd",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Hunting girl",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Spectral sword (swords)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Hippogryph",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 527,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 527,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Olrox's Quarters Enemies",
+                "sections": [
+                    {
+                        "name": "Bloody zombie",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Skelerang",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Spectral sword",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Valhalla knight",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Blade",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Hammer",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Olrox",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canFly,$canTransform,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 622,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 622,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Colosseum Enemies",
+                "sections": [
+                    {
+                        "name": "Bone scimitar",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Blade soldier",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bone musket",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Plate lord",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Axe knight (armored)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Owl",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Armor lord",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Hunting girl",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Owl knight",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Paranthropus",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Blade master",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Grave keeper",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Minotaurus",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Werewolf",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Valhalla knight",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies",
+                            "open_are,jewelofopen,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 718,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 718,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Underground Caverns Enemies",
+                "sections": [
+                    {
+                        "name": "Bat",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bone archer",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Scylla wyrm",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Skeleton ape",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Spear guard",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Toad",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Frog",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Frozen shade",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "open_no4,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Corpseweed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Scylla",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Fishhead",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,holysymbol,$canCheckEnemies",
+                            "open_no4,$canFly,holysymbol,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Killer fish",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,holysymbol,$canCheckEnemies",
+                            "open_no4,$canFly,holysymbol,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Succubus",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 814,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 814,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Abandoned Mine Enemies",
+                "sections": [
+                    {
+                        "name": "Bat",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Corpseweed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Gremlin",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Salem witch",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Cerberos",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Venus weed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,demoncard,$canCheckEnemies",
+                            "jewelofopen,leapstone,demoncard,$canCheckEnemies",
+                            "jewelofopen,$canDash,demoncard,$canCheckEnemies",
+                            "open_no4,$canFly,demoncard,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 910,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 910,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Catacombs Enemies",
+                "sections": [
+                    {
+                        "name": "Blood skeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Thornweed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Slime",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Wereskeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Grave keeper",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Gremlin",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bone ark",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Lossoth",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Discus lord",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Large slime",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Hellfire beast",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Granfaloon",
+                        "item_count": 1,
+                        "access_rules": [
+                            "jewelofopen,$canFly,$canCheckEnemies",
+                            "jewelofopen,leapstone,$canCheckEnemies",
+                            "jewelofopen,$canDash,$canCheckEnemies",
+                            "open_no4,$canFly,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 1006,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 1006,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Clock Tower Enemies",
+                "sections": [
+                    {
+                        "name": "Medusa head",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Medusa head (yellow)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Phantom skull",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Sword lord",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Skull lord",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Flail guard",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Vandal sword",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Flea armor",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Harpy",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Cloaked knight",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Karasuman",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canJump,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 1101,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 1101,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Castle Keep Enemies",
+                "sections": [
+                    {
+                        "name": "Axe knight (armored)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canFly,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Flea rider",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canFly,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "normal",
+                        "x": 1197,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 1197,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Reverse Castle Keep Enemies",
+                "sections": [
+                    {
+                        "name": "Skull lord",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Tombstone",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Yorick",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 48,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 48,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Reverse Clock Tower Enemies",
+                "sections": [
+                    {
+                        "name": "Medusa head",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Medusa head (yellow)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Valhalla knight",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Cloaked knight",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bomb knight",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Darkwing bat",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 144,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 144,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Reverse Outer Wall Enemies",
+                "sections": [
+                    {
+                        "name": "Stone skull",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Paranthropus",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Jack O'bones",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Nova skeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "The creature",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 239,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 239,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Forbidden Library Enemies",
+                "sections": [
+                    {
+                        "name": "Lion",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Scarecrow",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Schmoo",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Tin man",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 335,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 335,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Black Marble Gallery Enemies",
+                "sections": [
+                    {
+                        "name": "Stone skull",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Thornweed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Medusa head",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Medusa head (yellow)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Corpseweed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Blade",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Gurkha",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Jack O'bones",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Nova skeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Gorgon",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Guardian",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 431,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 431,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Reverse Entrance Enemies",
+                "sections": [
+                    {
+                        "name": "Jack O'bones",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Dragon rider",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Nova skeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Orobourous",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Fire warg",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Warg rider",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Blue venus weed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Dodo bird",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 527,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 527,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Necromancy Laboratory Enemies",
+                "sections": [
+                    {
+                        "name": "Ctulhu",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Gremlin",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Lesser demon",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Salem witch",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bitterfly",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Fire demon",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Imp",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Beezelbub",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 622,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 622,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Reverse Colosseum Enemies",
+                "sections": [
+                    {
+                        "name": "Stone skull",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Werewolf (reverse)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Minotaur",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "White dragon",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Fake Grant",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Fake Trevor",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Fake Sipha",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Azaghal",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 718,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 718,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Death Wing's Lair Enemies",
+                "sections": [
+                    {
+                        "name": "Medusa head",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Medusa head (yellow)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Ctulhu",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Karasuman",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Flying zombie",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Ghost dancer",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Malachi",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Akmodan II",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Azaghal",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 814,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 814,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Anti-Chapel Enemies",
+                "sections": [
+                    {
+                        "name": "Ballon pod",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Archer",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Black panther",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Sniper of goth",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Spectral sword (shields)",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Medusa",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Imp",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 910,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 910,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Reverse Caverns Enemies",
+                "sections": [
+                    {
+                        "name": "Killer fish",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Ballon pod",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Jack O'bones",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Nova skeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Rock knight",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Cave troll",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Dark octopus",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Blue venus weed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Doppleganger40",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Imp",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 1006,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 1006,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Cave Enemies",
+                "sections": [
+                    {
+                        "name": "Bat",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Thornweed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Gaibon",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Slogra",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Corpseweed",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Death",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 1101,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 1101,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            },
+            {
+                "name": "Floating Catacombs Enemies",
+                "sections": [
+                    {
+                        "name": "Blood skeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Bat",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Skeleton",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Frozen half",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Salome",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    },
+                    {
+                        "name": "Galamoth",
+                        "item_count": 1,
+                        "access_rules": [
+                            "$canAccessInvertedCastle,$canCheckEnemies"
+                        ]
+                    }
+                ],
+                "map_locations": [
+                    {
+                        "map": "inverted",
+                        "x": 1197,
+                        "y": 66,
+                        "size": 40,
+                        "border_thickness": 4
+                    },
+                    {
+                        "map": "vertical",
+                        "x": 1197,
+                        "y": 156,
+                        "size": 40,
+                        "border_thickness": 4
+                    }
+                ]
+            }
+        ]
+    }
+]
