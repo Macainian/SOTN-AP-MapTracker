@@ -2,7 +2,7 @@
     "versions": [
             {
             "package_version": "0.3.0",
-            "download_url": "https://github.com/Michpem/SOTN-AP-MapTracker/releases/download/0.3.0/SOTN-AP-MapTracker.zip",
+            "download_url": "https://github.com/Macainian/SOTN-AP-MapTracker/releases/download/0.3.0/SOTN-AP-MapTracker.zip",
             "sha256": "-",
             "changelog": [
                 "Added enemysanity: a row of squares above the maps, one per area, listing the enemies found there",
