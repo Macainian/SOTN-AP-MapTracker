@@ -59,6 +59,9 @@ if not IS_ITEMS_ONLY then
     Tracker:AddLocations("locations/inverted/colosseum.json")
     Tracker:AddLocations("locations/inverted/clock_tower.json")
     Tracker:AddLocations("locations/inverted/keep.json")
+
+    -- Enemysanity
+    Tracker:AddLocations("locations/enemysanity.json")
 end
 
 -- Layout

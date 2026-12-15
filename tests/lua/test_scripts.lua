@@ -156,4 +156,41 @@ t.test("onClear restores location check counts", function()
     t.eq(loc.AvailableChestCount, 2, "restored")
 end)
 
+-- Enemysanity ------------------------------------------------------------------
+
+t.test("enemy checks need Faerie Scroll only when that option is on", function()
+    t.eq(canCheckEnemies(), true, "option off")
+    own("enemy_scroll")
+    t.eq(canCheckEnemies(), false, "option on, no scroll")
+    own("faeriescroll")
+    t.eq(canCheckEnemies(), true, "option on, scroll")
+end)
+
+t.test("every enemy ID maps to at least one square", function()
+    for id = 400, 540 do
+        local codes = getLocationCodes(id)
+        t.eq(#codes > 0, true, "codes for " .. id)
+    end
+end)
+
+t.test("hitting an enemy clears it in every area it appears in", function()
+    onClear({})
+    local codes = getLocationCodes(401)  -- Bat
+    t.eq(#codes > 1, true, "bat is in several areas")
+    onLocation(401, "Enemysanity - Bat")
+    for _, code in ipairs(codes) do
+        t.eq(t.objects[code].AvailableChestCount, 0, code)
+    end
+    onClear({})
+    for _, code in ipairs(codes) do
+        t.eq(t.objects[code].AvailableChestCount, 1, code .. " after clear")
+    end
+end)
+
+t.test("enemy_scroll is read from slot data", function()
+    onClear({ enemysanity = 1, enemy_scroll = 1 })
+    t.eq(t.objects.enemysanity.CurrentStage, 1, "enemysanity")
+    t.eq(t.objects.enemy_scroll.CurrentStage, 1, "enemy_scroll")
+end)
+
 t.run()

@@ -34,6 +34,11 @@ function canAccessInvertedCastle()
     return canFly() and hasItem("holyglasses")
 end
 
+-- Enemysanity checks need Faerie Scroll when that option is on.
+function canCheckEnemies()
+    return not hasItem("enemy_scroll") or hasItem("faeriescroll")
+end
+
 function canFightDracula()
     return getItemCount('pieceofvlad') == 5 and
             getItemCount('bosses_killed') >= getItemCount('bosses_need')

@@ -18,9 +18,20 @@ print("")
 
 ScriptHost:LoadScript("scripts/autotracking/item_mapping.lua")
 ScriptHost:LoadScript("scripts/autotracking/location_mapping.lua")
+ScriptHost:LoadScript("scripts/autotracking/enemy_mapping.lua")
 
 CUR_INDEX = -1
 SLOT_DATA = nil
+
+
+-- Every tracker location code for a location ID.  An enemysanity enemy is listed in each area it appears in.
+function getLocationCodes(location_id)
+    local code = LOCATIONS_MAPPING[location_id]
+    if code then
+        return { code }
+    end
+    return ENEMY_LOCATIONS_MAPPING[location_id] or {}
+end
 
 
 function onClear(slot_data)
@@ -30,6 +41,18 @@ function onClear(slot_data)
     end
     SLOT_DATA = slot_data
     CUR_INDEX = -1
+
+    -- reset enemysanity locations
+    for _, codes in pairs(ENEMY_LOCATIONS_MAPPING) do
+        for _, code in ipairs(codes) do
+            local obj = Tracker:FindObjectForCode(code)
+            if obj then
+                obj.AvailableChestCount = obj.ChestCount
+            elseif AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
+                print(string.format("onClear: could not find location %s", code))
+            end
+        end
+    end
 
     -- reset locations
     for location_id, _ in pairs(LOCATIONS_MAPPING) do
@@ -75,7 +98,7 @@ function onClear(slot_data)
     end
 
     -- Check settings from slot data.
-    for _, v in ipairs({ "open_no4", "open_are", "item_pool", "boss_locations", "enemysanity" }) do
+    for _, v in ipairs({ "open_no4", "open_are", "item_pool", "boss_locations", "enemysanity", "enemy_scroll" }) do
         local flag = slot_data[v]
         if flag ~= nil then
             local obj = Tracker:FindObjectForCode(v)
@@ -152,32 +175,34 @@ function onLocation(location_id, location_name)
         print(string.format("called onLocation: location_id %s, location_name %s", location_id, location_name))
     end
 
-    local code = LOCATIONS_MAPPING[location_id]
-    if not code then
+    local codes = getLocationCodes(location_id)
+    if #codes == 0 then
         if AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
             print(string.format("onLocation: could not find location_id %s", location_id))
         end
         return
     end
 
-    local obj = Tracker:FindObjectForCode(code)
-    if obj then
-        -- Update the chest count if there's any checks left.
-        if obj.AvailableChestCount > 0 then
-            obj.AvailableChestCount = obj.AvailableChestCount - 1
-        end
-
-        -- Check if this location has a hosted item to collect.
-        local hosted_code = HOSTED_ITEMS[location_id]
-        if hosted_code then
-            local hosted_obj = Tracker:FindObjectForCode(hosted_code)
-            if hosted_obj then
-                hosted_obj.Active = true
+    for _, code in ipairs(codes) do
+        local obj = Tracker:FindObjectForCode(code)
+        if obj then
+            -- Update the chest count if there's any checks left.
+            if obj.AvailableChestCount > 0 then
+                obj.AvailableChestCount = obj.AvailableChestCount - 1
             end
+        elseif AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
+            print(string.format("called onLocation: location_id %s, location_name %s", location_id, location_name))
+            print(string.format("onLocation: could not find location %s", code))
         end
-    elseif AUTOTRACKER_ENABLE_DEBUG_LOGGING_AP then
-        print(string.format("called onLocation: location_id %s, location_name %s", location_id, location_name))
-        print(string.format("onLocation: could not find location %s", code))
+    end
+
+    -- Check if this location has a hosted item to collect.
+    local hosted_code = HOSTED_ITEMS[location_id]
+    if hosted_code then
+        local hosted_obj = Tracker:FindObjectForCode(hosted_code)
+        if hosted_obj then
+            hosted_obj.Active = true
+        end
     end
 end
 
